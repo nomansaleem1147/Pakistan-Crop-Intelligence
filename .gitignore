@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.tmp
+.streamlit/secrets.toml
+data/
+outputs/
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.xlsx
+*.nc
